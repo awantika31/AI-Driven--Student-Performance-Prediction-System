@@ -1,501 +1,501 @@
 Gender,Math,Reading,Writing,Attendance,Study_Hours,Parental_Education,Lunch,Test_Preparation,Performance
-Male,77,97,62,94,6,Master,Free/Reduced,Completed,Pass
-Female,86,80,40,97,8,Bachelor,Free/Reduced,None,Pass
-Female,31,31,48,71,1,Bachelor,Standard,None,Fail
-Female,69,52,46,51,6,Bachelor,Free/Reduced,Completed,Fail
-Male,85,31,69,99,8,High School,Free/Reduced,Completed,Pass
-Female,54,36,78,88,2,Bachelor,Free/Reduced,Completed,Fail
-Female,49,90,60,65,5,High School,Standard,Completed,Pass
-Male,34,61,54,78,5,Bachelor,Standard,None,Fail
-Female,75,69,52,56,5,Master,Free/Reduced,Completed,Pass
-Female,43,91,73,83,6,Master,Free/Reduced,None,Pass
-Female,42,55,55,98,6,High School,Standard,Completed,Fail
-Male,85,37,55,79,2,Master,Standard,None,Fail
-Male,86,62,43,99,6,Bachelor,Standard,Completed,Pass
-Male,53,86,34,57,4,Master,Free/Reduced,Completed,Fail
-Female,78,62,58,88,1,High School,Free/Reduced,Completed,Pass
-Female,46,57,81,87,5,Master,Free/Reduced,Completed,Pass
-Male,51,47,83,82,4,High School,Standard,Completed,Pass
-Male,80,53,79,95,4,High School,Free/Reduced,None,Pass
-Male,33,64,37,73,6,Bachelor,Standard,None,Fail
-Male,70,84,98,60,8,Bachelor,Standard,None,Pass
-Female,38,44,86,73,7,Master,Standard,None,Fail
-Female,54,49,53,89,6,Master,Free/Reduced,Completed,Fail
-Female,56,55,67,99,3,Bachelor,Standard,Completed,Fail
-Male,62,81,88,76,1,Master,Free/Reduced,None,Pass
-Male,96,89,83,55,5,High School,Free/Reduced,Completed,Excellent
-Female,37,66,47,63,2,Master,Standard,None,Fail
-Male,57,47,51,54,4,High School,Free/Reduced,None,Fail
-Male,60,35,46,77,2,Master,Free/Reduced,None,Fail
-Female,100,36,100,51,1,Bachelor,Standard,Completed,Pass
-Male,40,86,57,70,1,Master,Free/Reduced,None,Pass
-Female,99,80,81,57,5,High School,Free/Reduced,None,Excellent
-Female,88,64,86,55,4,Master,Standard,None,Pass
-Female,96,77,49,61,6,Bachelor,Standard,Completed,Pass
-Male,100,35,93,72,4,Master,Standard,Completed,Pass
-Male,93,88,45,96,6,Master,Standard,None,Pass
-Male,41,96,57,73,1,High School,Standard,Completed,Pass
-Male,60,73,35,61,1,Master,Free/Reduced,None,Fail
-Female,57,70,72,73,8,Master,Free/Reduced,None,Pass
-Female,65,75,74,91,1,High School,Standard,Completed,Pass
-Male,68,74,74,91,1,Bachelor,Standard,None,Pass
-Female,59,37,70,88,5,Bachelor,Standard,None,Fail
-Female,74,63,62,53,3,Bachelor,Standard,None,Pass
-Male,79,65,74,68,5,Bachelor,Standard,None,Pass
-Male,72,78,48,59,7,Bachelor,Standard,None,Pass
-Male,60,95,34,67,4,Master,Standard,Completed,Pass
-Male,86,69,79,71,7,Master,Standard,Completed,Pass
-Male,54,99,53,51,6,Bachelor,Standard,Completed,Pass
-Male,48,53,69,91,6,Master,Standard,Completed,Fail
-Female,70,34,80,55,6,Bachelor,Free/Reduced,None,Pass
-Female,76,87,94,92,6,Master,Free/Reduced,Completed,Excellent
-Female,44,68,78,74,1,Master,Standard,Completed,Pass
-Male,73,97,83,68,6,Bachelor,Free/Reduced,Completed,Pass
-Male,75,30,88,72,4,Bachelor,Standard,None,Pass
-Male,71,77,34,71,2,High School,Standard,Completed,Pass
-Male,73,57,52,66,7,Master,Standard,None,Pass
-Male,60,43,34,88,5,Bachelor,Free/Reduced,Completed,Fail
-Female,37,41,74,87,2,Master,Free/Reduced,Completed,Fail
-Male,85,38,81,86,5,High School,Standard,None,Pass
-Female,43,94,81,68,4,High School,Standard,Completed,Pass
-Female,79,86,35,50,2,Master,Standard,None,Pass
-Female,92,96,71,66,5,High School,Free/Reduced,Completed,Excellent
-Male,94,73,66,86,6,Bachelor,Standard,None,Pass
-Male,60,35,94,57,1,Master,Standard,Completed,Pass
-Female,53,74,54,53,7,Master,Free/Reduced,Completed,Pass
-Female,45,32,56,73,3,High School,Free/Reduced,None,Fail
-Male,77,74,32,93,4,High School,Free/Reduced,Completed,Pass
-Male,57,63,62,85,6,High School,Free/Reduced,None,Pass
-Female,51,80,87,71,1,High School,Standard,Completed,Pass
-Female,85,54,58,80,3,Master,Free/Reduced,Completed,Pass
-Male,87,52,91,67,2,Bachelor,Standard,Completed,Pass
-Male,35,89,66,68,7,Master,Free/Reduced,Completed,Pass
-Female,53,69,84,82,1,High School,Free/Reduced,None,Pass
-Female,92,100,89,97,7,Master,Free/Reduced,Completed,Excellent
-Male,37,39,35,83,5,Bachelor,Free/Reduced,None,Fail
-Male,37,61,48,89,5,Bachelor,Free/Reduced,Completed,Fail
-Male,48,56,59,73,2,Master,Free/Reduced,Completed,Fail
-Female,43,34,89,63,7,Master,Free/Reduced,None,Fail
-Female,74,95,39,76,7,Master,Free/Reduced,Completed,Pass
-Female,50,72,55,50,1,Bachelor,Standard,None,Fail
-Male,43,30,68,74,4,Bachelor,Standard,Completed,Fail
-Female,49,60,92,67,1,High School,Standard,Completed,Pass
-Female,55,54,30,52,7,Master,Standard,Completed,Fail
-Male,82,71,43,87,2,Master,Free/Reduced,Completed,Pass
-Male,33,53,71,53,2,High School,Free/Reduced,None,Fail
-Male,37,89,80,78,3,Bachelor,Free/Reduced,Completed,Pass
-Female,62,31,67,97,6,High School,Standard,None,Fail
-Male,44,49,54,85,5,Bachelor,Standard,None,Fail
-Female,63,36,89,95,1,High School,Free/Reduced,None,Pass
-Female,84,60,91,78,8,Master,Standard,None,Pass
-Female,81,38,93,79,5,Master,Free/Reduced,Completed,Pass
-Male,68,64,35,65,2,High School,Free/Reduced,Completed,Fail
-Female,49,50,35,75,4,Master,Standard,None,Fail
-Female,36,58,36,68,4,Master,Free/Reduced,Completed,Fail
-Male,56,60,37,59,5,Bachelor,Standard,None,Fail
-Female,88,70,80,69,2,Bachelor,Standard,Completed,Pass
-Male,91,63,68,72,8,Master,Free/Reduced,Completed,Pass
-Female,99,87,81,77,2,Bachelor,Free/Reduced,None,Excellent
-Female,64,49,83,84,7,Master,Free/Reduced,None,Pass
-Female,86,84,53,85,2,High School,Free/Reduced,Completed,Pass
-Male,89,72,83,72,4,Bachelor,Standard,None,Pass
-Male,85,84,44,56,8,Master,Standard,Completed,Pass
-Female,93,83,42,84,4,Master,Standard,None,Pass
-Male,41,41,42,89,7,High School,Standard,None,Fail
-Male,94,86,80,90,1,High School,Standard,None,Excellent
-Male,44,42,38,90,2,Master,Standard,Completed,Fail
-Male,90,81,83,67,8,High School,Standard,None,Pass
-Male,69,72,100,93,2,Bachelor,Standard,None,Pass
-Male,37,49,53,94,3,High School,Standard,None,Fail
-Female,81,54,42,79,2,Bachelor,Standard,None,Fail
-Male,62,59,69,87,8,Master,Standard,Completed,Pass
-Female,51,32,63,65,2,Bachelor,Free/Reduced,Completed,Fail
-Female,96,81,70,75,5,High School,Standard,Completed,Pass
-Female,76,32,86,100,2,High School,Free/Reduced,Completed,Pass
-Female,83,89,47,83,2,Bachelor,Free/Reduced,None,Pass
-Male,38,79,43,50,5,High School,Standard,None,Fail
-Male,78,82,76,71,7,High School,Free/Reduced,None,Pass
-Female,45,37,83,74,8,Master,Free/Reduced,None,Fail
-Female,87,48,85,54,6,Master,Free/Reduced,Completed,Pass
-Male,88,75,41,94,4,Master,Free/Reduced,Completed,Pass
-Female,49,42,95,64,7,Bachelor,Free/Reduced,None,Pass
-Male,85,52,32,60,1,Master,Free/Reduced,None,Fail
-Female,33,35,71,66,3,High School,Standard,None,Fail
-Male,83,37,41,96,2,Master,Standard,None,Fail
-Male,55,52,45,73,6,Bachelor,Free/Reduced,None,Fail
-Female,60,63,89,98,5,High School,Free/Reduced,Completed,Pass
-Male,77,58,50,61,3,Bachelor,Free/Reduced,None,Pass
-Male,89,66,75,79,3,Bachelor,Standard,None,Pass
-Female,81,40,51,95,1,Master,Standard,None,Fail
-Male,62,59,99,90,3,High School,Standard,None,Pass
-Female,47,40,75,72,4,High School,Free/Reduced,None,Fail
-Female,54,42,72,56,5,Bachelor,Free/Reduced,Completed,Fail
-Female,99,79,44,80,4,Master,Standard,None,Pass
-Female,42,64,30,67,4,High School,Free/Reduced,None,Fail
-Male,49,57,69,96,5,High School,Standard,None,Fail
-Male,78,93,72,61,5,Master,Free/Reduced,Completed,Pass
-Male,30,82,75,93,6,Master,Standard,None,Pass
-Female,39,86,88,97,3,Bachelor,Free/Reduced,None,Pass
-Male,37,57,80,67,4,High School,Standard,Completed,Fail
-Male,99,69,39,91,5,High School,Standard,Completed,Pass
-Female,95,92,84,73,6,High School,Free/Reduced,Completed,Excellent
-Male,72,59,91,71,1,Master,Free/Reduced,None,Pass
-Male,80,80,62,51,4,Master,Standard,None,Pass
-Female,77,49,40,95,7,Bachelor,Free/Reduced,None,Fail
-Male,79,75,36,81,7,Bachelor,Free/Reduced,None,Pass
-Female,69,63,62,61,2,Bachelor,Free/Reduced,None,Pass
-Female,48,76,31,58,1,High School,Free/Reduced,None,Fail
-Male,90,76,40,56,5,Master,Standard,None,Pass
-Female,89,95,60,73,8,Master,Standard,None,Pass
-Male,97,73,75,68,4,Master,Free/Reduced,Completed,Pass
-Male,82,53,85,69,6,Master,Free/Reduced,None,Pass
-Female,45,31,57,98,8,High School,Free/Reduced,Completed,Fail
-Male,61,81,52,79,3,Bachelor,Standard,None,Pass
-Male,83,99,30,60,3,High School,Standard,None,Pass
-Female,47,41,63,99,7,High School,Free/Reduced,None,Fail
-Female,56,52,93,98,4,Master,Free/Reduced,Completed,Pass
-Female,32,49,68,90,5,Bachelor,Free/Reduced,None,Fail
-Female,89,34,97,67,3,High School,Free/Reduced,Completed,Pass
-Female,48,67,48,68,3,Master,Standard,None,Fail
-Male,51,73,43,52,5,High School,Free/Reduced,None,Fail
-Male,56,50,78,78,3,Bachelor,Free/Reduced,Completed,Pass
-Male,74,100,77,56,6,High School,Standard,Completed,Pass
-Male,53,50,84,97,6,Master,Standard,Completed,Pass
-Male,43,73,84,80,3,Bachelor,Standard,Completed,Pass
-Male,58,86,91,99,1,Bachelor,Free/Reduced,Completed,Pass
-Female,63,30,35,87,7,High School,Free/Reduced,Completed,Fail
-Male,45,53,61,65,7,Master,Standard,Completed,Fail
-Male,48,41,64,93,3,Bachelor,Standard,None,Fail
-Female,31,37,33,95,4,Master,Standard,None,Fail
-Female,43,57,90,94,4,High School,Standard,Completed,Pass
-Male,79,82,92,73,1,High School,Standard,None,Pass
-Female,82,92,57,69,3,Bachelor,Free/Reduced,None,Pass
-Female,56,96,36,96,3,High School,Standard,None,Pass
-Male,83,32,71,50,2,Bachelor,Free/Reduced,Completed,Pass
-Male,79,61,91,92,6,Master,Standard,None,Pass
-Female,53,44,44,81,5,High School,Free/Reduced,Completed,Fail
-Female,40,89,67,69,7,Master,Free/Reduced,None,Pass
-Female,76,93,84,88,7,Bachelor,Free/Reduced,Completed,Pass
-Male,44,62,40,60,5,High School,Free/Reduced,Completed,Fail
-Male,38,100,76,61,4,High School,Standard,None,Pass
-Male,86,83,35,94,5,Bachelor,Standard,Completed,Pass
-Female,36,93,37,53,4,Master,Free/Reduced,Completed,Fail
-Male,74,72,89,51,2,Master,Free/Reduced,Completed,Pass
-Male,68,46,31,57,4,Master,Standard,Completed,Fail
-Male,51,79,83,58,4,Master,Standard,Completed,Pass
-Female,30,77,30,96,2,Master,Free/Reduced,None,Fail
-Female,96,83,67,93,6,Master,Standard,Completed,Pass
-Female,63,52,60,65,2,High School,Free/Reduced,Completed,Fail
-Male,84,32,54,61,6,Master,Free/Reduced,None,Fail
-Female,48,58,82,67,1,High School,Free/Reduced,None,Pass
-Female,97,84,98,85,7,Master,Free/Reduced,Completed,Excellent
-Female,41,95,55,66,1,High School,Standard,Completed,Pass
-Female,63,65,48,70,2,High School,Free/Reduced,Completed,Fail
-Male,63,96,91,87,6,Master,Free/Reduced,None,Pass
-Female,57,69,37,80,1,High School,Standard,Completed,Fail
-Male,98,32,82,96,4,Bachelor,Free/Reduced,Completed,Pass
-Female,84,61,48,58,4,Master,Free/Reduced,Completed,Pass
-Female,46,60,75,72,6,Bachelor,Free/Reduced,Completed,Pass
-Male,70,68,92,98,5,Master,Standard,Completed,Pass
-Male,45,89,60,70,2,Bachelor,Standard,None,Pass
-Female,91,90,42,79,1,High School,Free/Reduced,Completed,Pass
-Male,94,63,31,54,7,High School,Standard,None,Pass
-Female,80,50,34,89,3,Master,Standard,Completed,Fail
-Female,97,38,41,75,5,Master,Standard,Completed,Fail
-Male,94,64,40,54,7,High School,Free/Reduced,Completed,Pass
-Female,78,68,47,69,8,Master,Standard,Completed,Pass
-Female,68,63,90,92,2,High School,Free/Reduced,None,Pass
-Male,62,40,91,69,7,Bachelor,Standard,None,Pass
-Female,59,98,76,69,1,Bachelor,Free/Reduced,None,Pass
-Male,41,56,73,55,3,High School,Free/Reduced,None,Fail
-Male,63,88,49,74,5,Bachelor,Free/Reduced,Completed,Pass
-Male,92,30,80,71,7,High School,Standard,Completed,Pass
-Male,38,36,86,61,3,Bachelor,Free/Reduced,Completed,Fail
-Male,34,39,84,71,7,Master,Free/Reduced,Completed,Fail
-Male,71,79,45,92,1,High School,Standard,None,Pass
-Male,42,35,80,77,8,Master,Standard,Completed,Fail
-Male,49,49,73,67,2,Bachelor,Free/Reduced,Completed,Fail
-Female,70,84,65,76,4,Bachelor,Free/Reduced,None,Pass
-Female,32,82,51,65,4,Bachelor,Free/Reduced,Completed,Fail
-Female,38,95,83,59,3,High School,Free/Reduced,Completed,Pass
-Male,64,85,86,80,7,Bachelor,Free/Reduced,None,Pass
-Female,98,71,37,55,4,Bachelor,Free/Reduced,Completed,Pass
-Female,64,43,67,81,3,Bachelor,Free/Reduced,None,Fail
-Male,46,68,32,89,3,Bachelor,Free/Reduced,Completed,Fail
-Female,43,86,51,86,6,Master,Free/Reduced,Completed,Pass
-Male,98,31,30,94,6,High School,Standard,Completed,Fail
-Female,92,93,53,81,1,Master,Standard,Completed,Pass
-Female,86,51,64,69,1,High School,Standard,Completed,Pass
-Male,37,60,51,61,7,High School,Standard,None,Fail
-Male,87,38,61,66,5,Bachelor,Free/Reduced,Completed,Pass
-Male,55,93,100,90,2,High School,Standard,None,Pass
-Male,68,95,79,87,2,Master,Standard,None,Pass
-Male,55,79,96,95,8,Master,Free/Reduced,None,Pass
-Female,42,33,45,57,8,Bachelor,Free/Reduced,Completed,Fail
-Female,48,45,96,85,7,Bachelor,Free/Reduced,None,Pass
-Female,63,95,100,59,4,Master,Standard,None,Excellent
-Male,46,47,31,76,7,Master,Free/Reduced,Completed,Fail
-Male,65,94,83,83,3,Master,Free/Reduced,Completed,Pass
-Female,89,85,43,94,4,Bachelor,Standard,Completed,Pass
-Male,78,68,31,66,1,High School,Standard,None,Fail
-Female,98,86,52,87,5,Master,Free/Reduced,Completed,Pass
-Male,79,83,61,64,2,High School,Standard,None,Pass
-Male,79,96,75,70,5,Master,Free/Reduced,Completed,Pass
-Female,68,70,93,75,3,Bachelor,Standard,None,Pass
-Female,56,96,99,100,2,Master,Free/Reduced,Completed,Pass
-Male,63,94,59,94,7,Master,Standard,None,Pass
-Female,49,58,92,70,1,Master,Free/Reduced,Completed,Pass
-Male,53,42,86,71,2,Master,Free/Reduced,Completed,Pass
-Female,87,95,74,68,1,Bachelor,Free/Reduced,Completed,Excellent
-Female,53,34,75,83,1,Master,Free/Reduced,None,Fail
-Male,40,37,69,89,5,Master,Standard,None,Fail
-Male,38,37,36,76,1,Master,Standard,None,Fail
-Female,75,56,43,80,6,High School,Free/Reduced,Completed,Fail
-Female,99,96,56,97,4,Bachelor,Free/Reduced,Completed,Pass
-Female,80,30,93,75,2,Master,Free/Reduced,Completed,Pass
-Female,31,37,96,75,4,Bachelor,Standard,None,Fail
-Female,45,64,95,52,4,Master,Standard,Completed,Pass
-Female,83,80,32,61,5,Bachelor,Standard,None,Pass
-Male,76,30,60,61,4,Master,Standard,Completed,Fail
-Female,40,47,52,79,8,Master,Standard,Completed,Fail
-Male,47,92,30,89,2,Master,Standard,Completed,Fail
-Male,91,73,58,66,1,High School,Free/Reduced,Completed,Pass
-Female,34,41,45,78,2,Master,Free/Reduced,Completed,Fail
-Male,38,86,58,88,5,Master,Free/Reduced,Completed,Pass
-Female,50,71,61,99,4,Bachelor,Free/Reduced,Completed,Pass
-Male,88,95,78,60,4,Master,Standard,None,Excellent
-Male,39,36,79,79,4,High School,Standard,None,Fail
-Female,66,51,58,91,2,High School,Free/Reduced,None,Fail
-Female,38,44,48,90,7,Master,Free/Reduced,Completed,Fail
-Female,63,48,73,67,2,High School,Free/Reduced,Completed,Pass
-Male,59,87,70,74,7,Master,Free/Reduced,None,Pass
-Male,47,98,40,54,6,Bachelor,Standard,None,Pass
-Male,65,73,49,96,5,Bachelor,Free/Reduced,Completed,Pass
-Male,84,50,95,76,7,Master,Free/Reduced,None,Pass
-Male,45,70,54,55,1,High School,Standard,Completed,Fail
-Female,37,97,58,53,3,Bachelor,Standard,Completed,Pass
-Male,30,97,87,76,4,Bachelor,Free/Reduced,None,Pass
-Female,63,43,58,62,3,High School,Standard,None,Fail
-Female,49,38,47,57,7,Master,Free/Reduced,Completed,Fail
-Male,48,75,76,74,6,High School,Standard,Completed,Pass
-Male,71,48,52,89,7,Master,Standard,Completed,Fail
-Male,70,80,54,90,2,High School,Free/Reduced,Completed,Pass
-Male,59,69,52,83,2,High School,Standard,Completed,Pass
-Male,59,56,30,60,8,Master,Standard,Completed,Fail
-Male,75,64,39,50,6,Bachelor,Standard,None,Fail
-Male,75,95,67,89,1,High School,Standard,Completed,Pass
-Female,95,100,66,66,3,High School,Free/Reduced,None,Excellent
-Male,83,91,89,66,1,High School,Standard,None,Excellent
-Male,62,45,50,84,1,Bachelor,Standard,None,Fail
-Female,96,50,43,64,7,Master,Standard,Completed,Pass
-Male,51,85,88,80,7,Bachelor,Free/Reduced,None,Pass
-Male,33,98,97,73,7,High School,Standard,Completed,Pass
-Female,34,83,85,60,8,Bachelor,Free/Reduced,None,Pass
-Male,75,43,69,52,8,Bachelor,Standard,Completed,Pass
-Female,39,63,97,77,5,Master,Standard,Completed,Pass
-Male,72,93,52,69,4,High School,Free/Reduced,None,Pass
-Male,36,49,75,84,7,High School,Free/Reduced,Completed,Fail
-Female,72,98,72,85,8,High School,Free/Reduced,None,Pass
-Female,53,32,30,72,5,Master,Free/Reduced,None,Fail
-Male,68,54,65,77,3,High School,Standard,Completed,Pass
-Male,36,90,43,62,6,Bachelor,Free/Reduced,Completed,Fail
-Male,97,74,91,63,3,High School,Standard,None,Excellent
-Male,82,40,59,83,3,High School,Free/Reduced,None,Pass
-Male,34,65,78,88,4,High School,Standard,Completed,Fail
-Male,31,65,93,97,8,Master,Free/Reduced,None,Pass
-Female,100,83,81,71,6,Master,Standard,None,Excellent
-Male,84,52,55,64,2,Master,Free/Reduced,None,Pass
-Male,90,73,63,51,2,Bachelor,Free/Reduced,Completed,Pass
-Male,66,94,80,100,8,Master,Free/Reduced,Completed,Pass
-Female,88,87,81,76,4,Master,Standard,Completed,Excellent
-Male,45,57,50,68,7,Bachelor,Standard,None,Fail
-Female,43,34,41,73,5,Master,Standard,None,Fail
-Female,74,79,43,88,8,Master,Standard,Completed,Pass
-Female,57,54,31,86,1,Master,Standard,Completed,Fail
-Male,82,61,70,91,8,High School,Free/Reduced,Completed,Pass
-Male,76,43,73,93,5,High School,Free/Reduced,Completed,Pass
-Male,64,83,98,89,3,Bachelor,Standard,None,Pass
-Male,71,89,49,89,4,Bachelor,Standard,None,Pass
-Female,82,60,41,90,3,Master,Standard,Completed,Pass
-Female,50,35,43,97,8,Master,Free/Reduced,None,Fail
-Male,36,80,91,75,2,Bachelor,Free/Reduced,Completed,Pass
-Male,40,81,50,51,1,High School,Free/Reduced,None,Fail
-Female,65,82,100,77,6,High School,Standard,None,Pass
-Male,32,80,80,56,6,Bachelor,Standard,None,Pass
-Female,64,64,84,89,2,Master,Free/Reduced,Completed,Pass
-Male,49,60,44,72,4,Master,Free/Reduced,Completed,Fail
-Female,46,37,67,100,4,High School,Standard,None,Fail
-Male,87,73,30,98,7,Master,Standard,Completed,Pass
-Male,57,58,58,72,2,Bachelor,Standard,Completed,Fail
-Female,96,54,50,88,2,Master,Free/Reduced,None,Pass
-Male,32,47,43,77,5,High School,Free/Reduced,Completed,Fail
-Male,52,75,96,81,8,Master,Free/Reduced,None,Pass
-Female,55,67,43,72,3,Master,Standard,None,Fail
-Male,79,96,52,95,4,High School,Standard,None,Pass
-Male,40,100,48,60,3,Bachelor,Standard,Completed,Pass
-Male,49,94,76,64,7,Master,Standard,Completed,Pass
-Female,81,38,99,68,7,Bachelor,Free/Reduced,None,Pass
-Male,64,83,69,71,2,High School,Free/Reduced,None,Pass
-Female,78,62,35,87,5,Master,Free/Reduced,Completed,Fail
-Male,51,87,73,83,7,Bachelor,Free/Reduced,None,Pass
-Female,95,59,46,92,1,Master,Free/Reduced,Completed,Pass
-Male,60,65,67,50,5,Bachelor,Free/Reduced,None,Pass
-Female,38,46,77,84,5,Master,Free/Reduced,None,Fail
-Female,82,82,44,51,5,High School,Standard,Completed,Pass
-Female,48,86,36,84,2,Master,Free/Reduced,None,Fail
-Male,70,62,83,64,8,Master,Free/Reduced,None,Pass
-Female,67,39,81,51,3,High School,Standard,Completed,Pass
-Female,32,93,79,61,6,High School,Free/Reduced,None,Pass
-Female,95,56,47,92,1,Master,Free/Reduced,Completed,Pass
-Male,46,72,36,75,2,Master,Standard,None,Fail
-Female,65,70,94,100,7,High School,Free/Reduced,None,Pass
-Female,64,36,33,98,4,High School,Standard,None,Fail
-Male,58,30,51,90,6,Bachelor,Free/Reduced,Completed,Fail
-Female,30,66,46,50,2,High School,Standard,Completed,Fail
-Male,72,78,88,89,8,Bachelor,Standard,Completed,Pass
-Male,76,52,51,51,7,High School,Free/Reduced,None,Fail
-Female,95,74,89,52,1,Bachelor,Standard,None,Excellent
-Female,83,43,98,58,1,High School,Free/Reduced,None,Pass
-Female,33,48,42,81,8,High School,Standard,None,Fail
-Male,70,49,40,90,8,Master,Free/Reduced,Completed,Fail
-Female,97,59,80,62,4,High School,Standard,Completed,Pass
-Female,64,84,83,71,7,Bachelor,Standard,Completed,Pass
-Female,72,62,47,98,1,High School,Free/Reduced,None,Pass
-Male,71,53,67,56,1,Bachelor,Standard,None,Pass
-Female,46,98,69,53,4,High School,Standard,Completed,Pass
-Female,88,47,66,83,2,Bachelor,Standard,None,Pass
-Male,79,47,34,64,8,Master,Free/Reduced,Completed,Fail
-Female,99,83,82,99,4,Master,Free/Reduced,Completed,Excellent
-Female,62,55,84,77,6,Bachelor,Free/Reduced,None,Pass
-Male,35,43,71,70,5,Bachelor,Free/Reduced,None,Fail
-Male,38,39,78,61,5,Master,Standard,Completed,Fail
-Female,72,37,43,95,8,Master,Free/Reduced,None,Fail
-Male,95,99,70,76,3,High School,Standard,None,Excellent
-Female,71,90,86,54,5,Bachelor,Standard,Completed,Pass
-Male,66,99,77,80,5,Master,Free/Reduced,None,Pass
-Female,68,43,30,84,2,High School,Standard,None,Fail
-Male,88,72,97,84,4,Bachelor,Standard,None,Excellent
-Female,51,56,71,55,3,High School,Free/Reduced,Completed,Fail
-Female,35,44,95,100,8,High School,Standard,None,Fail
-Female,67,95,49,70,2,Bachelor,Free/Reduced,None,Pass
-Male,80,39,34,59,6,Master,Standard,Completed,Fail
-Female,36,93,63,99,8,Bachelor,Standard,Completed,Pass
-Female,59,55,99,50,8,Bachelor,Free/Reduced,None,Pass
-Male,42,76,43,64,6,Master,Free/Reduced,Completed,Fail
-Male,33,68,30,50,3,Master,Standard,Completed,Fail
-Male,51,85,60,95,8,Bachelor,Free/Reduced,None,Pass
-Female,74,48,78,87,6,Master,Standard,None,Pass
-Female,99,87,34,96,1,High School,Free/Reduced,Completed,Pass
-Male,53,100,35,55,6,High School,Free/Reduced,Completed,Pass
-Male,59,47,91,71,8,High School,Free/Reduced,None,Pass
-Male,96,31,98,100,4,Bachelor,Standard,Completed,Pass
-Male,61,39,53,90,6,Master,Free/Reduced,Completed,Fail
-Female,81,73,63,62,7,Master,Standard,Completed,Pass
-Female,47,49,51,71,6,Master,Standard,Completed,Fail
-Male,63,46,78,81,7,High School,Standard,Completed,Pass
-Male,54,75,60,73,4,High School,Free/Reduced,None,Pass
-Female,35,72,84,65,7,High School,Standard,Completed,Pass
-Female,77,55,85,75,6,Master,Standard,None,Pass
-Male,61,94,90,60,8,Master,Free/Reduced,Completed,Pass
-Male,52,59,88,82,8,Master,Standard,None,Pass
-Male,92,91,59,98,8,Bachelor,Standard,None,Pass
-Male,94,50,49,77,3,Bachelor,Standard,None,Pass
-Female,68,95,82,70,7,Master,Free/Reduced,None,Pass
-Male,83,91,86,96,6,Master,Free/Reduced,Completed,Excellent
-Female,76,65,47,82,7,Bachelor,Standard,Completed,Pass
-Female,56,81,78,96,7,High School,Standard,None,Pass
-Male,49,35,66,51,7,Bachelor,Free/Reduced,Completed,Fail
-Female,68,76,51,62,3,Bachelor,Free/Reduced,Completed,Pass
-Male,57,74,61,86,5,High School,Free/Reduced,Completed,Pass
-Female,54,30,60,55,8,Bachelor,Free/Reduced,None,Fail
-Female,84,97,81,95,8,Bachelor,Standard,Completed,Excellent
-Female,99,73,52,57,3,Master,Standard,Completed,Pass
-Male,67,67,57,51,3,Bachelor,Standard,None,Pass
-Female,72,33,95,61,8,Bachelor,Standard,Completed,Pass
-Male,97,77,40,80,1,Master,Free/Reduced,Completed,Pass
-Female,49,35,54,82,6,Bachelor,Free/Reduced,None,Fail
-Female,49,44,74,52,7,High School,Standard,None,Fail
-Male,30,97,40,51,1,Master,Standard,None,Fail
-Male,95,99,86,58,3,High School,Free/Reduced,None,Excellent
-Female,48,79,93,61,2,Master,Free/Reduced,Completed,Pass
-Female,35,31,94,71,7,High School,Free/Reduced,None,Fail
-Female,94,66,56,91,5,High School,Standard,Completed,Pass
-Male,45,88,91,77,3,Bachelor,Standard,Completed,Pass
-Female,64,57,86,50,1,Bachelor,Standard,None,Pass
-Male,81,30,90,86,3,Bachelor,Free/Reduced,None,Pass
-Female,90,99,33,90,4,Bachelor,Standard,Completed,Pass
-Male,95,88,58,67,8,Master,Free/Reduced,None,Pass
-Male,75,61,52,99,4,Bachelor,Standard,Completed,Pass
-Female,42,92,93,67,7,High School,Standard,Completed,Pass
-Female,40,32,54,76,6,High School,Standard,None,Fail
-Female,72,92,91,84,6,Master,Free/Reduced,Completed,Excellent
-Female,73,77,31,100,4,Bachelor,Free/Reduced,None,Pass
-Female,43,31,33,99,8,High School,Standard,Completed,Fail
-Female,41,75,49,85,5,High School,Free/Reduced,Completed,Fail
-Male,56,30,93,82,4,High School,Free/Reduced,Completed,Fail
-Male,30,42,45,64,3,Bachelor,Standard,Completed,Fail
-Female,37,60,98,73,6,High School,Standard,None,Pass
-Female,49,38,57,84,7,Master,Free/Reduced,Completed,Fail
-Female,46,59,57,72,5,Master,Standard,Completed,Fail
-Female,74,46,91,84,8,Master,Free/Reduced,Completed,Pass
-Male,46,65,92,52,7,Master,Standard,None,Pass
-Male,34,33,92,83,8,Bachelor,Free/Reduced,Completed,Fail
-Female,35,30,53,66,2,High School,Standard,None,Fail
-Male,91,84,52,88,4,High School,Free/Reduced,Completed,Pass
-Male,56,68,56,97,4,Bachelor,Free/Reduced,None,Pass
-Male,69,94,30,75,2,Bachelor,Free/Reduced,None,Pass
-Female,42,81,41,55,2,Master,Free/Reduced,Completed,Fail
-Female,48,78,56,64,2,High School,Standard,None,Pass
-Female,42,60,45,82,1,Master,Standard,None,Fail
-Male,82,77,33,78,2,Master,Free/Reduced,None,Pass
-Male,94,98,44,69,8,Master,Standard,Completed,Pass
-Male,78,73,43,56,8,Master,Standard,None,Pass
-Male,45,90,52,77,8,Master,Standard,None,Pass
-Male,40,39,85,80,4,Bachelor,Free/Reduced,Completed,Fail
-Male,80,31,50,95,4,High School,Free/Reduced,Completed,Fail
-Female,66,73,69,56,7,Master,Standard,Completed,Pass
-Male,95,72,78,56,5,Bachelor,Standard,None,Pass
-Male,65,89,50,64,2,Master,Free/Reduced,None,Pass
-Male,42,90,35,65,4,Master,Standard,None,Fail
-Male,60,89,77,52,4,High School,Free/Reduced,None,Pass
-Female,84,60,97,97,1,Bachelor,Standard,Completed,Pass
-Male,80,54,99,66,8,Master,Free/Reduced,Completed,Pass
-Male,85,93,93,94,3,Bachelor,Free/Reduced,None,Excellent
-Male,67,55,37,56,5,Bachelor,Standard,None,Fail
-Male,61,77,40,66,7,High School,Standard,None,Fail
-Male,99,41,98,98,8,Master,Standard,Completed,Pass
-Male,73,45,44,96,8,Master,Free/Reduced,None,Fail
-Female,38,32,69,89,3,Master,Free/Reduced,None,Fail
-Female,79,42,39,77,1,Master,Standard,None,Fail
-Female,59,49,30,100,8,Bachelor,Standard,Completed,Fail
-Female,67,77,87,85,2,Bachelor,Standard,None,Pass
-Male,42,58,75,61,7,High School,Free/Reduced,None,Fail
-Male,54,50,69,65,7,Bachelor,Standard,None,Fail
-Female,39,83,80,98,7,High School,Free/Reduced,None,Pass
-Male,62,100,58,69,8,Master,Free/Reduced,Completed,Pass
-Female,53,49,30,69,1,Bachelor,Standard,None,Fail
-Male,93,96,98,56,3,High School,Standard,None,Excellent
-Female,95,97,82,81,6,High School,Free/Reduced,None,Excellent
-Male,59,73,57,100,4,Master,Standard,Completed,Pass
-Male,91,58,100,63,1,High School,Free/Reduced,None,Pass
-Female,32,76,96,57,8,Master,Free/Reduced,Completed,Pass
-Female,81,30,30,70,4,High School,Standard,Completed,Fail
-Female,44,85,86,83,2,High School,Standard,Completed,Pass
-Female,45,63,93,54,1,High School,Standard,Completed,Pass
-Female,52,75,84,67,6,High School,Free/Reduced,None,Pass
-Female,43,63,33,75,5,Bachelor,Standard,None,Fail
-Male,86,48,32,67,5,Master,Free/Reduced,None,Fail
-Female,94,58,52,53,3,High School,Standard,None,Pass
-Female,96,77,76,63,8,High School,Standard,None,Pass
-Female,39,97,100,98,6,Bachelor,Standard,Completed,Pass
-Female,85,53,84,71,1,High School,Free/Reduced,None,Pass
-Male,55,74,51,85,1,High School,Free/Reduced,Completed,Pass
-Male,56,48,79,97,6,Master,Free/Reduced,Completed,Pass
-Female,66,30,86,76,5,Bachelor,Free/Reduced,None,Pass
-Female,57,92,32,59,2,High School,Free/Reduced,None,Pass
-Male,94,85,87,87,1,High School,Standard,None,Excellent
-Male,98,63,94,64,4,Master,Standard,None,Excellent
-Male,86,36,55,80,2,Bachelor,Free/Reduced,None,Fail
-Female,91,51,77,75,5,Master,Standard,Completed,Pass
-Female,98,76,86,75,7,Master,Free/Reduced,Completed,Excellent
-Male,56,49,72,87,2,Bachelor,Standard,Completed,Fail
+Female,65,86,67,84,1,High School,Standard,None,Pass
+Male,69,36,30,93,5,Bachelor,Free/Reduced,None,Fail
+Male,50,47,64,67,2,High School,Free/Reduced,Completed,Fail
+Male,32,43,32,86,2,Bachelor,Standard,Completed,Fail
+Male,62,100,32,71,5,Bachelor,Standard,None,Pass
+Female,30,34,72,56,1,Master,Free/Reduced,None,Fail
+Male,64,94,94,78,5,Master,Free/Reduced,Completed,Pass
+Female,97,50,84,92,5,Bachelor,Standard,None,Pass
+Female,42,90,96,62,2,High School,Standard,Completed,Pass
+Female,62,58,67,53,1,Master,Free/Reduced,None,Pass
+Male,51,41,91,72,1,Master,Free/Reduced,None,Pass
+Female,40,70,86,79,5,Bachelor,Standard,Completed,Pass
+Female,72,33,60,88,5,High School,Free/Reduced,None,Fail
+Female,84,79,61,77,4,High School,Standard,None,Pass
+Female,69,71,56,99,8,Master,Free/Reduced,Completed,Pass
+Male,82,67,50,93,7,Bachelor,Free/Reduced,Completed,Pass
+Female,74,91,52,89,4,Master,Standard,Completed,Pass
+Female,85,66,63,70,6,Bachelor,Standard,None,Pass
+Female,39,35,42,99,2,High School,Standard,None,Fail
+Female,41,54,60,93,4,Master,Standard,Completed,Fail
+Male,92,84,61,55,3,Bachelor,Standard,Completed,Pass
+Female,97,72,73,74,7,Bachelor,Standard,None,Pass
+Male,61,74,68,58,2,Master,Free/Reduced,None,Pass
+Male,51,58,67,83,4,Bachelor,Free/Reduced,None,Fail
+Male,37,56,71,74,5,Bachelor,Standard,Completed,Fail
+Female,42,56,47,70,7,High School,Free/Reduced,Completed,Fail
+Male,84,71,73,100,7,Bachelor,Free/Reduced,Completed,Pass
+Female,77,43,66,65,4,Master,Free/Reduced,None,Pass
+Female,35,52,59,100,6,Master,Free/Reduced,None,Fail
+Female,50,94,35,59,8,Master,Free/Reduced,Completed,Fail
+Male,65,33,95,73,4,High School,Free/Reduced,None,Pass
+Female,49,44,68,63,1,Bachelor,Standard,None,Fail
+Female,55,55,50,68,1,Bachelor,Free/Reduced,None,Fail
+Male,94,32,98,60,5,High School,Standard,None,Pass
+Female,32,34,77,65,3,Master,Free/Reduced,Completed,Fail
+Female,97,53,45,80,6,High School,Standard,Completed,Pass
+Male,71,44,86,94,1,Bachelor,Free/Reduced,Completed,Pass
+Female,65,73,85,58,7,High School,Standard,Completed,Pass
+Female,67,36,75,58,2,Master,Free/Reduced,None,Fail
+Female,91,84,67,71,3,Master,Standard,Completed,Pass
+Female,82,50,57,65,5,Bachelor,Standard,None,Pass
+Female,54,43,42,70,8,High School,Standard,Completed,Fail
+Female,69,89,88,75,8,Bachelor,Free/Reduced,Completed,Pass
+Female,30,32,81,71,2,High School,Free/Reduced,None,Fail
+Male,89,85,66,91,2,Bachelor,Free/Reduced,None,Pass
+Male,88,58,79,61,6,Master,Standard,Completed,Pass
+Male,59,45,40,64,5,Bachelor,Free/Reduced,None,Fail
+Male,58,70,99,90,2,High School,Standard,Completed,Pass
+Female,92,51,51,74,2,High School,Standard,Completed,Pass
+Female,83,57,66,59,7,Bachelor,Free/Reduced,None,Pass
+Female,74,85,77,98,7,Master,Free/Reduced,None,Pass
+Female,43,95,52,92,6,High School,Free/Reduced,None,Pass
+Female,56,78,96,81,8,Bachelor,Standard,Completed,Pass
+Male,49,74,91,57,6,Master,Standard,Completed,Pass
+Female,73,62,75,86,2,High School,Standard,Completed,Pass
+Female,47,73,88,79,2,High School,Free/Reduced,Completed,Pass
+Female,53,48,60,55,5,Bachelor,Standard,None,Fail
+Male,63,65,74,66,8,High School,Free/Reduced,Completed,Pass
+Male,45,86,74,74,6,Bachelor,Free/Reduced,None,Pass
+Male,41,79,81,76,8,Bachelor,Standard,Completed,Pass
+Male,41,100,53,67,3,High School,Free/Reduced,Completed,Pass
+Female,56,88,61,57,4,High School,Free/Reduced,Completed,Pass
+Female,41,54,45,87,6,Master,Free/Reduced,None,Fail
+Female,58,66,83,67,8,Bachelor,Free/Reduced,Completed,Pass
+Female,94,32,99,71,7,High School,Free/Reduced,None,Pass
+Male,52,85,58,74,3,Bachelor,Free/Reduced,Completed,Pass
+Female,61,80,96,90,8,High School,Standard,Completed,Pass
+Male,33,58,69,65,8,Bachelor,Standard,None,Fail
+Male,98,58,82,50,6,High School,Free/Reduced,None,Pass
+Male,34,85,63,90,7,High School,Standard,None,Pass
+Female,58,74,77,90,1,High School,Standard,None,Pass
+Female,59,59,55,89,8,High School,Free/Reduced,Completed,Fail
+Female,42,51,36,60,3,High School,Free/Reduced,None,Fail
+Male,40,83,70,88,1,Master,Standard,Completed,Pass
+Male,91,90,45,59,6,Bachelor,Standard,None,Pass
+Female,61,50,51,62,4,Master,Standard,Completed,Fail
+Female,50,45,82,90,2,High School,Standard,None,Fail
+Female,49,34,98,94,7,Bachelor,Standard,None,Pass
+Female,32,55,71,83,5,Bachelor,Standard,Completed,Fail
+Female,63,43,38,91,3,High School,Standard,None,Fail
+Male,34,45,56,61,7,High School,Standard,None,Fail
+Female,60,33,74,56,1,Master,Standard,Completed,Fail
+Female,74,81,48,81,6,Master,Free/Reduced,Completed,Pass
+Female,74,87,57,86,6,Bachelor,Free/Reduced,Completed,Pass
+Male,53,39,58,95,1,Master,Free/Reduced,None,Fail
+Male,59,57,85,75,8,Master,Free/Reduced,None,Pass
+Male,93,84,47,89,2,High School,Free/Reduced,Completed,Pass
+Female,64,93,38,71,5,Master,Standard,Completed,Pass
+Female,70,61,79,89,3,Master,Free/Reduced,Completed,Pass
+Male,100,35,66,99,5,High School,Free/Reduced,Completed,Pass
+Female,60,94,42,67,8,High School,Standard,None,Pass
+Male,37,82,90,87,6,Master,Standard,None,Pass
+Female,82,85,72,98,8,Master,Standard,Completed,Pass
+Female,56,64,60,94,5,Bachelor,Free/Reduced,None,Pass
+Male,70,60,56,61,5,Bachelor,Free/Reduced,None,Pass
+Female,67,54,61,92,6,Bachelor,Free/Reduced,None,Pass
+Male,87,80,71,53,8,Bachelor,Free/Reduced,None,Pass
+Female,38,35,82,55,5,High School,Standard,Completed,Fail
+Female,80,43,91,87,7,Bachelor,Standard,None,Pass
+Male,68,85,96,70,8,Master,Free/Reduced,None,Pass
+Female,30,99,31,73,4,Master,Free/Reduced,Completed,Fail
+Male,59,78,40,57,6,Master,Free/Reduced,Completed,Fail
+Male,69,95,66,74,7,High School,Free/Reduced,None,Pass
+Male,65,52,85,81,2,Master,Standard,Completed,Pass
+Male,62,77,67,62,7,Master,Standard,None,Pass
+Female,43,50,94,88,1,Bachelor,Free/Reduced,Completed,Pass
+Female,49,74,100,80,1,Bachelor,Free/Reduced,Completed,Pass
+Male,46,61,92,53,3,Master,Free/Reduced,Completed,Pass
+Female,85,67,83,81,5,Bachelor,Standard,None,Pass
+Female,80,98,47,59,2,High School,Free/Reduced,None,Pass
+Male,66,78,61,64,6,Master,Free/Reduced,Completed,Pass
+Female,65,79,95,76,6,Master,Standard,Completed,Pass
+Female,36,51,57,74,4,Master,Standard,None,Fail
+Female,100,52,31,61,1,Master,Standard,None,Pass
+Female,71,55,93,66,4,Bachelor,Free/Reduced,None,Pass
+Female,46,64,77,96,3,Master,Standard,None,Pass
+Female,61,49,49,52,6,High School,Standard,Completed,Fail
+Female,87,30,61,80,4,Bachelor,Standard,None,Fail
+Female,63,72,58,81,3,High School,Standard,Completed,Pass
+Male,36,95,88,72,8,High School,Free/Reduced,None,Pass
+Male,80,44,38,67,8,Master,Standard,Completed,Fail
+Male,44,68,54,73,1,High School,Free/Reduced,None,Fail
+Female,52,46,73,83,2,High School,Free/Reduced,None,Fail
+Female,47,42,40,64,5,Master,Standard,None,Fail
+Female,72,100,32,97,6,Bachelor,Free/Reduced,Completed,Pass
+Male,67,96,74,90,6,Master,Standard,Completed,Pass
+Male,56,35,65,88,2,Master,Free/Reduced,Completed,Fail
+Male,63,66,33,80,5,High School,Standard,None,Fail
+Female,91,31,68,93,5,Master,Free/Reduced,None,Pass
+Female,50,60,94,90,7,Master,Standard,Completed,Pass
+Male,40,91,68,91,7,High School,Free/Reduced,None,Pass
+Female,64,43,92,72,1,High School,Free/Reduced,Completed,Pass
+Female,43,89,100,70,6,High School,Free/Reduced,Completed,Pass
+Male,92,63,78,99,4,Bachelor,Free/Reduced,None,Pass
+Male,37,98,40,65,3,High School,Free/Reduced,None,Fail
+Female,53,37,35,52,3,High School,Standard,Completed,Fail
+Male,94,88,62,79,1,High School,Free/Reduced,None,Pass
+Male,78,54,51,93,4,Bachelor,Standard,None,Pass
+Female,87,41,100,74,3,High School,Standard,Completed,Pass
+Female,70,64,67,84,8,Master,Standard,Completed,Pass
+Female,54,61,97,63,8,Master,Standard,None,Pass
+Male,32,87,40,75,2,Master,Free/Reduced,Completed,Fail
+Male,63,75,65,58,7,Master,Free/Reduced,Completed,Pass
+Male,50,42,47,96,8,High School,Standard,None,Fail
+Female,38,46,79,87,3,High School,Standard,None,Fail
+Male,34,71,89,54,4,High School,Standard,Completed,Pass
+Female,78,61,81,87,1,High School,Standard,Completed,Pass
+Female,71,41,76,87,6,Bachelor,Standard,None,Pass
+Female,61,32,87,91,5,High School,Free/Reduced,None,Pass
+Female,65,80,71,65,5,Bachelor,Standard,Completed,Pass
+Male,70,42,68,74,6,High School,Free/Reduced,None,Pass
+Male,69,71,91,72,6,Bachelor,Standard,None,Pass
+Female,73,76,80,87,5,Master,Standard,Completed,Pass
+Female,54,33,52,68,3,Master,Standard,None,Fail
+Female,71,34,84,57,8,High School,Free/Reduced,Completed,Pass
+Male,66,87,78,68,1,Bachelor,Free/Reduced,None,Pass
+Male,81,88,41,99,1,Master,Standard,Completed,Pass
+Female,73,62,82,68,5,Bachelor,Free/Reduced,None,Pass
+Female,54,59,77,83,7,Master,Free/Reduced,Completed,Pass
+Male,47,70,60,97,3,High School,Free/Reduced,Completed,Fail
+Female,92,35,60,80,6,Bachelor,Free/Reduced,None,Pass
+Female,40,34,91,61,1,High School,Standard,None,Fail
+Male,35,62,70,66,5,Bachelor,Standard,None,Fail
+Male,45,98,86,52,5,Master,Free/Reduced,Completed,Pass
+Female,55,55,79,82,5,Master,Standard,Completed,Pass
+Male,69,88,73,77,6,Bachelor,Standard,None,Pass
+Female,75,85,57,74,6,High School,Standard,Completed,Pass
+Male,49,91,95,78,3,High School,Standard,None,Pass
+Male,46,32,50,97,5,Bachelor,Standard,Completed,Fail
+Female,50,35,84,68,8,Bachelor,Standard,None,Fail
+Female,68,71,70,64,1,Master,Free/Reduced,Completed,Pass
+Female,67,88,97,53,7,Bachelor,Standard,Completed,Pass
+Female,44,68,89,98,5,High School,Standard,Completed,Pass
+Male,46,91,68,91,1,High School,Standard,Completed,Pass
+Female,90,74,56,77,8,Bachelor,Free/Reduced,None,Pass
+Male,39,71,60,78,4,Bachelor,Free/Reduced,None,Fail
+Male,94,75,46,51,5,Bachelor,Standard,Completed,Pass
+Male,74,83,81,55,4,Master,Standard,Completed,Pass
+Female,33,58,62,58,2,Bachelor,Standard,Completed,Fail
+Female,51,72,70,83,2,High School,Free/Reduced,None,Pass
+Female,89,42,92,66,1,High School,Standard,Completed,Pass
+Female,83,54,69,67,3,Bachelor,Free/Reduced,None,Pass
+Female,98,100,77,73,4,Master,Standard,Completed,Excellent
+Female,85,56,74,89,5,High School,Standard,Completed,Pass
+Male,99,47,88,84,8,Bachelor,Free/Reduced,None,Pass
+Female,50,86,86,89,4,High School,Free/Reduced,Completed,Pass
+Female,90,44,53,54,8,High School,Standard,Completed,Pass
+Female,60,78,51,55,8,High School,Standard,Completed,Pass
+Male,52,81,43,66,2,High School,Standard,None,Fail
+Male,51,85,48,100,4,Master,Free/Reduced,None,Pass
+Male,59,92,88,99,3,Master,Standard,Completed,Pass
+Male,75,59,82,95,5,Master,Standard,None,Pass
+Female,44,71,92,54,4,High School,Standard,Completed,Pass
+Male,66,72,54,69,3,Master,Standard,Completed,Pass
+Male,50,94,41,61,5,Bachelor,Standard,Completed,Pass
+Male,34,94,37,61,4,High School,Standard,None,Fail
+Female,49,95,78,62,4,Master,Free/Reduced,Completed,Pass
+Female,63,51,46,57,7,Bachelor,Standard,Completed,Fail
+Male,73,34,91,63,8,High School,Free/Reduced,None,Pass
+Female,96,90,49,83,1,Bachelor,Standard,Completed,Pass
+Male,57,100,38,93,8,Master,Standard,None,Pass
+Male,60,91,100,65,1,Master,Free/Reduced,None,Pass
+Male,60,98,98,64,3,Bachelor,Free/Reduced,None,Excellent
+Female,98,69,96,70,8,Master,Standard,Completed,Excellent
+Male,48,31,57,80,2,High School,Free/Reduced,Completed,Fail
+Female,74,73,79,58,7,Master,Free/Reduced,Completed,Pass
+Female,96,84,96,73,2,Master,Standard,None,Excellent
+Female,76,44,98,67,2,High School,Free/Reduced,Completed,Pass
+Female,70,84,43,70,5,High School,Standard,None,Pass
+Male,99,96,78,71,5,Bachelor,Standard,None,Excellent
+Male,76,53,64,97,3,Bachelor,Free/Reduced,Completed,Pass
+Female,57,69,84,79,2,Bachelor,Standard,Completed,Pass
+Female,75,46,43,81,4,Master,Free/Reduced,Completed,Fail
+Female,59,35,33,54,2,Master,Standard,Completed,Fail
+Female,97,70,97,57,5,Master,Free/Reduced,None,Excellent
+Male,64,53,97,70,6,High School,Free/Reduced,None,Pass
+Female,77,43,72,68,3,High School,Free/Reduced,None,Pass
+Female,41,54,49,68,7,Master,Free/Reduced,None,Fail
+Male,88,82,97,85,1,Bachelor,Standard,None,Excellent
+Female,60,38,79,67,1,High School,Free/Reduced,Completed,Fail
+Male,55,92,54,61,2,Master,Free/Reduced,None,Pass
+Male,95,50,45,72,7,Master,Free/Reduced,Completed,Pass
+Female,31,43,90,57,7,High School,Standard,None,Fail
+Female,36,32,53,61,7,Bachelor,Standard,Completed,Fail
+Female,63,37,96,66,4,Master,Free/Reduced,None,Pass
+Male,62,93,91,89,8,Master,Free/Reduced,Completed,Pass
+Male,89,73,42,57,2,High School,Standard,Completed,Pass
+Male,48,42,71,73,1,Master,Standard,None,Fail
+Male,66,54,95,91,1,High School,Standard,None,Pass
+Female,83,77,53,81,7,High School,Free/Reduced,Completed,Pass
+Female,65,55,88,51,1,Bachelor,Free/Reduced,Completed,Pass
+Female,90,36,97,64,3,Master,Free/Reduced,None,Pass
+Male,58,94,55,87,6,Master,Free/Reduced,None,Pass
+Female,58,61,56,93,7,High School,Free/Reduced,Completed,Fail
+Female,37,39,44,90,8,High School,Standard,Completed,Fail
+Male,47,60,71,78,1,Bachelor,Standard,None,Fail
+Male,49,74,64,92,8,Bachelor,Free/Reduced,Completed,Pass
+Female,30,61,91,93,1,Master,Free/Reduced,Completed,Pass
+Male,82,63,81,64,1,Master,Free/Reduced,Completed,Pass
+Male,98,55,36,94,5,High School,Free/Reduced,Completed,Pass
+Female,91,50,100,66,7,Bachelor,Standard,None,Pass
+Female,48,55,55,76,6,Master,Standard,Completed,Fail
+Male,98,46,35,96,7,High School,Standard,None,Fail
+Female,50,45,58,90,4,High School,Standard,None,Fail
+Female,98,32,45,64,7,Bachelor,Standard,None,Fail
+Female,64,30,66,51,5,Bachelor,Standard,None,Fail
+Male,44,71,39,93,1,High School,Free/Reduced,None,Fail
+Male,83,41,66,66,5,Master,Standard,None,Pass
+Male,83,74,42,100,3,High School,Free/Reduced,None,Pass
+Female,92,37,52,62,3,Master,Standard,None,Pass
+Female,92,93,61,68,5,Bachelor,Standard,Completed,Pass
+Male,57,49,30,62,1,Master,Free/Reduced,None,Fail
+Male,88,43,30,78,6,High School,Standard,None,Fail
+Female,70,98,61,57,3,High School,Free/Reduced,Completed,Pass
+Male,98,81,75,56,3,High School,Standard,Completed,Pass
+Male,66,66,88,92,1,Master,Standard,None,Pass
+Female,44,99,74,99,7,Bachelor,Standard,Completed,Pass
+Female,65,36,44,75,8,Bachelor,Free/Reduced,None,Fail
+Male,69,92,85,71,1,Bachelor,Free/Reduced,None,Pass
+Female,49,34,79,71,5,Master,Free/Reduced,None,Fail
+Female,91,86,70,93,8,Bachelor,Standard,None,Pass
+Male,41,47,40,70,4,Bachelor,Free/Reduced,None,Fail
+Male,54,88,77,89,1,High School,Free/Reduced,Completed,Pass
+Female,83,99,94,82,4,Master,Free/Reduced,Completed,Excellent
+Female,96,44,43,64,8,Master,Free/Reduced,Completed,Pass
+Male,94,56,37,87,4,Master,Free/Reduced,None,Pass
+Male,58,75,34,51,5,Master,Standard,None,Fail
+Male,72,98,39,72,6,Bachelor,Free/Reduced,Completed,Pass
+Female,70,87,81,53,6,Bachelor,Standard,Completed,Pass
+Male,52,60,42,67,5,Bachelor,Free/Reduced,Completed,Fail
+Female,32,72,87,80,4,Bachelor,Standard,None,Pass
+Male,84,59,36,63,2,High School,Free/Reduced,Completed,Fail
+Male,34,88,86,91,7,Master,Free/Reduced,Completed,Pass
+Male,79,30,84,74,5,High School,Free/Reduced,Completed,Pass
+Female,45,41,56,55,1,High School,Standard,Completed,Fail
+Male,36,59,81,77,8,Bachelor,Free/Reduced,None,Fail
+Male,49,93,83,66,3,Master,Free/Reduced,Completed,Pass
+Male,98,74,51,62,1,Bachelor,Free/Reduced,None,Pass
+Male,68,51,87,89,1,Master,Standard,None,Pass
+Female,66,82,86,100,4,Bachelor,Standard,Completed,Pass
+Female,82,53,57,74,2,High School,Free/Reduced,None,Pass
+Male,35,56,54,62,8,Master,Standard,None,Fail
+Male,99,78,58,79,5,Master,Free/Reduced,None,Pass
+Female,32,73,40,83,3,Bachelor,Standard,Completed,Fail
+Male,56,59,42,81,5,High School,Free/Reduced,None,Fail
+Male,83,46,36,97,1,Master,Free/Reduced,Completed,Fail
+Female,52,85,88,55,4,High School,Free/Reduced,None,Pass
+Female,67,32,60,80,7,High School,Free/Reduced,Completed,Fail
+Female,47,44,75,69,4,Bachelor,Free/Reduced,None,Fail
+Female,97,79,54,70,8,Master,Free/Reduced,None,Pass
+Female,72,80,30,98,1,Master,Standard,Completed,Pass
+Female,58,57,95,59,3,Master,Free/Reduced,Completed,Pass
+Male,83,36,65,74,1,High School,Standard,None,Pass
+Male,35,77,94,82,5,Bachelor,Standard,None,Pass
+Male,67,61,95,63,1,High School,Standard,None,Pass
+Female,39,73,79,89,3,Bachelor,Standard,None,Pass
+Female,69,30,57,63,6,Master,Standard,None,Fail
+Female,73,44,47,64,2,Bachelor,Standard,None,Fail
+Male,61,93,55,73,1,Master,Standard,None,Pass
+Female,36,57,92,60,3,High School,Free/Reduced,Completed,Pass
+Male,49,40,37,94,3,High School,Standard,Completed,Fail
+Female,33,76,55,60,2,Master,Standard,Completed,Fail
+Male,74,44,66,53,3,Master,Standard,Completed,Pass
+Female,94,76,45,97,6,High School,Free/Reduced,Completed,Pass
+Female,45,65,56,51,6,Master,Free/Reduced,Completed,Fail
+Male,37,81,61,69,6,Bachelor,Free/Reduced,None,Fail
+Female,76,56,62,86,8,Bachelor,Free/Reduced,None,Pass
+Female,75,54,92,57,4,Master,Standard,Completed,Pass
+Male,79,81,56,90,4,High School,Free/Reduced,None,Pass
+Female,35,88,95,53,7,High School,Standard,Completed,Pass
+Female,97,64,37,52,5,High School,Free/Reduced,Completed,Pass
+Male,72,30,91,70,4,Bachelor,Standard,Completed,Pass
+Male,83,73,67,88,1,Bachelor,Standard,Completed,Pass
+Male,90,59,98,88,6,Bachelor,Standard,Completed,Pass
+Male,85,62,34,85,8,Master,Free/Reduced,None,Pass
+Male,77,52,54,74,7,Bachelor,Standard,Completed,Pass
+Female,54,51,45,69,5,Bachelor,Standard,Completed,Fail
+Female,32,95,42,71,5,Bachelor,Free/Reduced,None,Fail
+Male,67,82,92,80,7,Bachelor,Standard,None,Pass
+Male,66,87,85,61,1,Master,Standard,None,Pass
+Male,91,59,73,59,7,Master,Standard,None,Pass
+Female,91,31,92,98,5,Bachelor,Free/Reduced,None,Pass
+Male,38,83,30,70,1,Bachelor,Standard,Completed,Fail
+Male,62,38,93,60,5,Bachelor,Free/Reduced,None,Pass
+Male,55,83,93,96,8,Bachelor,Standard,Completed,Pass
+Male,66,90,44,92,5,Master,Free/Reduced,None,Pass
+Male,96,46,75,87,1,High School,Free/Reduced,Completed,Pass
+Male,55,73,87,72,7,High School,Free/Reduced,None,Pass
+Male,99,93,66,90,1,Bachelor,Free/Reduced,None,Excellent
+Male,33,70,61,93,4,Master,Standard,None,Fail
+Female,38,43,41,57,3,Bachelor,Free/Reduced,Completed,Fail
+Male,83,32,57,89,7,Bachelor,Standard,None,Fail
+Female,84,43,71,91,6,Bachelor,Standard,Completed,Pass
+Male,84,83,32,77,5,High School,Standard,Completed,Pass
+Male,83,43,94,93,8,Bachelor,Standard,Completed,Pass
+Female,81,85,75,66,3,Bachelor,Standard,None,Pass
+Female,81,97,86,83,3,Bachelor,Free/Reduced,None,Excellent
+Male,69,35,99,91,2,High School,Standard,Completed,Pass
+Female,60,55,68,54,2,Master,Free/Reduced,Completed,Pass
+Female,73,56,48,57,3,Master,Standard,Completed,Fail
+Female,80,59,59,56,6,Master,Standard,None,Pass
+Female,69,76,32,67,6,Bachelor,Standard,None,Fail
+Female,76,59,60,97,1,Master,Standard,None,Pass
+Male,31,77,56,65,3,Bachelor,Standard,None,Fail
+Female,54,81,61,85,2,High School,Free/Reduced,None,Pass
+Male,70,84,60,100,5,High School,Free/Reduced,None,Pass
+Female,80,75,79,59,4,Bachelor,Free/Reduced,None,Pass
+Male,47,40,41,88,8,Bachelor,Standard,None,Fail
+Male,84,90,80,90,3,Bachelor,Standard,None,Pass
+Female,39,98,73,58,2,Master,Standard,None,Pass
+Male,68,70,68,57,3,Bachelor,Free/Reduced,Completed,Pass
+Female,85,84,57,70,2,Bachelor,Free/Reduced,Completed,Pass
+Female,46,83,47,87,5,Master,Standard,Completed,Fail
+Male,100,50,56,62,7,Bachelor,Standard,Completed,Pass
+Male,64,81,64,91,4,High School,Standard,Completed,Pass
+Female,30,38,42,59,4,Bachelor,Standard,None,Fail
+Male,49,90,36,76,6,Master,Free/Reduced,None,Fail
+Male,40,95,70,54,5,Bachelor,Standard,None,Pass
+Male,34,33,93,91,6,Master,Standard,Completed,Fail
+Female,65,43,38,85,3,Bachelor,Free/Reduced,Completed,Fail
+Male,77,100,33,84,6,Bachelor,Free/Reduced,Completed,Pass
+Female,46,43,76,61,2,Master,Standard,None,Fail
+Female,83,43,62,72,6,Bachelor,Free/Reduced,None,Pass
+Female,67,50,86,69,8,Bachelor,Standard,None,Pass
+Male,87,54,53,64,5,Bachelor,Free/Reduced,Completed,Pass
+Male,85,37,81,61,5,Master,Free/Reduced,None,Pass
+Male,67,48,50,86,6,Master,Free/Reduced,None,Fail
+Male,84,35,74,64,8,Master,Free/Reduced,None,Pass
+Female,30,91,45,62,5,Bachelor,Free/Reduced,Completed,Fail
+Female,34,72,48,59,1,Bachelor,Standard,Completed,Fail
+Male,71,61,35,98,2,High School,Free/Reduced,Completed,Fail
+Female,34,72,82,84,1,Bachelor,Free/Reduced,None,Pass
+Male,50,90,42,71,6,Master,Standard,Completed,Pass
+Female,85,90,88,64,4,Bachelor,Standard,None,Excellent
+Male,63,71,88,56,1,Master,Free/Reduced,None,Pass
+Male,63,89,68,82,8,High School,Standard,Completed,Pass
+Female,43,59,81,50,2,Master,Free/Reduced,None,Pass
+Female,39,45,62,68,7,Master,Standard,Completed,Fail
+Male,49,85,57,68,1,Master,Free/Reduced,Completed,Pass
+Female,97,78,48,77,7,High School,Standard,None,Pass
+Female,31,70,70,53,4,Master,Free/Reduced,None,Fail
+Male,92,64,30,90,1,Master,Standard,None,Pass
+Male,57,89,78,86,8,High School,Free/Reduced,Completed,Pass
+Male,84,41,35,82,2,High School,Free/Reduced,Completed,Fail
+Male,50,57,80,62,8,Master,Standard,None,Pass
+Male,35,81,86,99,4,High School,Free/Reduced,Completed,Pass
+Female,59,50,99,73,2,Bachelor,Free/Reduced,Completed,Pass
+Female,35,33,30,63,6,High School,Free/Reduced,None,Fail
+Male,34,82,86,79,4,Master,Standard,Completed,Pass
+Male,73,41,63,70,3,Master,Free/Reduced,Completed,Fail
+Female,88,56,40,67,7,High School,Free/Reduced,None,Pass
+Male,80,41,35,64,7,Bachelor,Standard,Completed,Fail
+Male,89,43,35,96,2,Bachelor,Standard,None,Fail
+Female,51,35,82,95,5,Bachelor,Standard,Completed,Fail
+Male,60,68,45,54,7,High School,Standard,Completed,Fail
+Male,35,46,41,75,1,High School,Free/Reduced,Completed,Fail
+Female,85,56,45,98,8,Master,Free/Reduced,None,Pass
+Female,68,63,66,72,8,Master,Free/Reduced,Completed,Pass
+Male,96,65,55,100,4,Master,Standard,None,Pass
+Female,54,51,41,72,1,Bachelor,Standard,None,Fail
+Male,43,79,81,80,4,Bachelor,Standard,Completed,Pass
+Female,75,39,55,86,7,High School,Standard,None,Fail
+Female,58,45,55,97,8,High School,Free/Reduced,Completed,Fail
+Male,64,78,86,67,2,High School,Standard,None,Pass
+Male,35,78,95,98,2,High School,Standard,Completed,Pass
+Male,34,97,84,94,8,Master,Standard,Completed,Pass
+Male,71,30,69,64,1,Master,Standard,Completed,Fail
+Female,80,30,65,62,7,Master,Free/Reduced,Completed,Fail
+Female,85,32,99,69,4,Bachelor,Free/Reduced,None,Pass
+Female,56,32,63,69,5,Master,Free/Reduced,Completed,Fail
+Female,47,32,50,56,1,High School,Standard,Completed,Fail
+Female,91,61,47,52,8,High School,Standard,None,Pass
+Female,99,93,44,54,4,High School,Standard,None,Pass
+Male,49,97,38,76,2,High School,Standard,Completed,Pass
+Male,54,93,86,92,6,Master,Standard,Completed,Pass
+Male,35,61,33,55,8,Bachelor,Standard,Completed,Fail
+Female,97,78,99,52,1,High School,Free/Reduced,None,Excellent
+Female,84,85,63,76,8,Master,Standard,None,Pass
+Female,52,44,95,75,3,High School,Standard,Completed,Pass
+Male,63,69,65,84,6,Master,Standard,Completed,Pass
+Male,53,65,64,98,3,High School,Standard,Completed,Pass
+Female,53,86,94,57,7,Master,Standard,Completed,Pass
+Male,93,93,89,50,7,High School,Standard,None,Excellent
+Female,70,55,82,63,3,High School,Standard,Completed,Pass
+Female,35,80,68,87,4,Master,Free/Reduced,Completed,Pass
+Male,51,44,32,95,5,Master,Standard,Completed,Fail
+Male,75,91,93,76,6,Master,Free/Reduced,Completed,Excellent
+Female,100,45,98,70,7,Bachelor,Standard,Completed,Pass
+Female,66,35,87,97,7,Bachelor,Standard,None,Pass
+Male,52,68,59,96,8,Master,Free/Reduced,None,Fail
+Female,60,50,32,59,3,High School,Standard,Completed,Fail
+Male,84,73,95,75,1,Master,Standard,Completed,Pass
+Male,59,76,100,64,3,High School,Free/Reduced,None,Pass
+Female,85,48,40,75,6,Bachelor,Free/Reduced,Completed,Fail
+Male,84,82,45,57,2,Master,Free/Reduced,Completed,Pass
+Female,93,63,93,68,7,High School,Free/Reduced,None,Pass
+Male,96,32,85,92,2,Master,Standard,None,Pass
+Male,54,54,39,77,8,Master,Free/Reduced,Completed,Fail
+Male,70,89,92,85,5,Master,Free/Reduced,None,Pass
+Male,60,38,46,72,8,High School,Standard,Completed,Fail
+Female,65,85,47,77,7,Master,Free/Reduced,None,Pass
+Female,32,91,92,62,5,Bachelor,Free/Reduced,None,Pass
+Male,48,94,58,89,5,High School,Standard,None,Pass
+Female,42,85,67,83,6,Bachelor,Standard,Completed,Pass
+Male,45,49,86,81,7,Bachelor,Standard,None,Pass
+Female,93,38,54,79,7,High School,Standard,None,Pass
+Female,56,71,32,68,2,Master,Standard,None,Fail
+Female,69,33,38,83,2,High School,Standard,None,Fail
+Female,95,87,50,97,5,Master,Standard,Completed,Pass
+Male,57,84,75,62,1,Master,Free/Reduced,Completed,Pass
+Female,34,41,46,94,4,High School,Free/Reduced,Completed,Fail
+Male,82,33,66,72,1,Master,Free/Reduced,None,Pass
+Male,82,47,49,75,1,Bachelor,Free/Reduced,None,Fail
+Female,42,97,51,71,4,High School,Free/Reduced,Completed,Pass
+Female,87,52,33,87,5,High School,Free/Reduced,Completed,Fail
+Female,47,97,100,95,7,Master,Free/Reduced,Completed,Pass
+Female,50,70,63,72,5,Bachelor,Standard,None,Pass
+Female,48,49,52,76,6,Master,Standard,Completed,Fail
+Male,59,57,73,73,3,Bachelor,Free/Reduced,Completed,Pass
+Male,81,97,40,77,8,Bachelor,Free/Reduced,Completed,Pass
+Male,39,50,90,64,7,Bachelor,Standard,Completed,Fail
+Male,63,97,60,56,1,Bachelor,Free/Reduced,Completed,Pass
+Male,37,46,78,77,2,High School,Free/Reduced,None,Fail
+Male,56,36,68,88,3,Master,Standard,Completed,Fail
+Female,59,95,61,53,3,Master,Standard,Completed,Pass
+Female,33,99,99,87,3,Master,Standard,None,Pass
+Male,83,30,90,50,7,Bachelor,Standard,None,Pass
+Male,58,82,44,94,8,Bachelor,Standard,None,Pass
+Female,77,64,93,59,4,Bachelor,Free/Reduced,None,Pass
+Female,88,88,46,78,6,Bachelor,Free/Reduced,Completed,Pass
+Female,68,100,100,86,7,Bachelor,Free/Reduced,Completed,Excellent
+Male,97,49,98,75,2,High School,Standard,Completed,Pass
+Female,44,33,53,98,6,Master,Standard,None,Fail
+Female,88,30,87,66,7,Master,Standard,Completed,Pass
+Male,76,83,92,68,5,Master,Free/Reduced,Completed,Pass
+Male,51,31,71,53,7,Bachelor,Free/Reduced,None,Fail
+Female,86,61,79,95,7,Master,Standard,Completed,Pass
+Male,33,63,61,99,5,High School,Free/Reduced,None,Fail
+Female,73,82,31,96,2,Master,Free/Reduced,None,Pass
+Female,97,47,58,63,1,High School,Free/Reduced,Completed,Pass
+Male,56,34,31,82,5,Bachelor,Standard,None,Fail
+Male,82,79,32,71,7,Master,Standard,None,Pass
+Male,71,38,64,90,7,Master,Standard,Completed,Fail
+Male,90,87,36,57,6,High School,Free/Reduced,None,Pass
+Male,63,34,87,99,8,High School,Standard,None,Pass
+Male,51,42,51,81,7,High School,Free/Reduced,Completed,Fail
+Female,68,55,39,84,2,Master,Standard,Completed,Fail
+Male,96,41,70,79,7,Master,Free/Reduced,None,Pass
+Female,92,57,44,52,7,Bachelor,Free/Reduced,None,Pass
+Female,53,81,61,64,1,High School,Free/Reduced,Completed,Pass
+Male,98,50,53,75,4,Bachelor,Free/Reduced,Completed,Pass
+Female,34,69,50,67,1,High School,Standard,None,Fail
+Male,91,44,51,55,2,Bachelor,Standard,None,Pass
+Female,64,53,45,58,5,Bachelor,Standard,Completed,Fail
+Male,32,56,69,83,3,High School,Standard,Completed,Fail
+Male,42,72,79,96,4,Master,Standard,Completed,Pass
+Female,64,88,95,90,5,Master,Free/Reduced,None,Pass
+Male,63,70,80,65,4,Master,Standard,Completed,Pass
+Male,45,38,32,94,7,Master,Free/Reduced,None,Fail
+Female,74,89,77,66,1,Master,Standard,None,Pass
